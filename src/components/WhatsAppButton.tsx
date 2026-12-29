@@ -23,7 +23,7 @@ export default function WhatsAppButton() {
       transition={{ duration: 0.5, delay: 1.2 }}
       whileHover={{ scale: 1.1 }}
       whileTap={{ scale: 0.95 }}
-      className="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-lg shadow-black/40"
+      className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-lg shadow-black/40"
     >
       <motion.span
         animate={{ scale: [1, 1.6, 1.6], opacity: [0.6, 0, 0] }}

@@ -5,7 +5,7 @@ import { processSteps } from "@/data/portfolio";
 
 export default function WorkProcess() {
   return (
-    <section id="process" className="relative py-16 md:py-24">
+    <section id="process" className="relative py-12 sm:py-16 md:py-24">
       <div className="section-container">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -42,9 +42,9 @@ export default function WorkProcess() {
           ))}
         </div>
 
-        <div className="lg:hidden relative pl-8">
-          <div className="absolute left-[1.15rem] top-2 bottom-2 w-px bg-text/10" />
-          <div className="space-y-8">
+        <div className="lg:hidden relative pl-12">
+          <div className="absolute left-[1.125rem] top-2 bottom-2 w-px bg-text/15" />
+          <div className="space-y-7">
             {processSteps.map((step, idx) => (
               <motion.div
                 key={step.title}
@@ -54,7 +54,7 @@ export default function WorkProcess() {
                 transition={{ duration: 0.5, delay: 0.05 * idx }}
                 className="relative"
               >
-                <span className="absolute -left-8 top-0 w-9 h-9 rounded-full bg-card border border-gold/40 flex items-center justify-center font-heading text-sm font-semibold text-gold">
+                <span className="absolute -left-12 top-0 w-9 h-9 rounded-full bg-card border border-gold/40 flex items-center justify-center font-heading text-sm font-semibold text-gold">
                   {idx + 1}
                 </span>
                 <p className="font-heading font-semibold text-text">{step.title}</p>

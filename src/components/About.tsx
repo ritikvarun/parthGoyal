@@ -6,8 +6,8 @@ import { aboutHighlights } from "@/data/portfolio";
 
 export default function About() {
   return (
-    <section id="about" className="relative py-16 md:py-24">
-      <div className="section-container grid lg:grid-cols-[0.9fr_1.1fr] gap-14 items-start">
+    <section id="about" className="relative py-12 sm:py-16 md:py-24">
+      <div className="section-container grid lg:grid-cols-[0.9fr_1.1fr] gap-8 sm:gap-10 lg:gap-14 items-start">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}

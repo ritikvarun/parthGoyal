@@ -9,7 +9,7 @@ export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="relative py-16 md:py-24">
+    <section id="faq" className="relative py-12 sm:py-16 md:py-24">
       <div className="section-container">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -41,9 +41,9 @@ export default function FAQ() {
                   aria-expanded={isOpen}
                   aria-controls={`faq-panel-${idx}`}
                   onClick={() => setOpenIndex(isOpen ? null : idx)}
-                  className="w-full flex items-center justify-between gap-4 text-left px-6 py-5 focus-visible:outline-none"
+                  className="w-full flex items-center justify-between gap-4 text-left px-4 py-4 sm:px-6 sm:py-5 focus-visible:outline-none"
                 >
-                  <span className="font-heading font-semibold text-text text-base md:text-lg">
+                  <span className="font-heading font-semibold text-text text-sm sm:text-base md:text-lg">
                     {faq.question}
                   </span>
                   <ChevronDown
@@ -64,7 +64,7 @@ export default function FAQ() {
                       transition={{ duration: 0.3, ease: "easeInOut" }}
                       className="overflow-hidden"
                     >
-                      <p className="text-text-muted text-sm leading-relaxed px-6 pb-5">
+                      <p className="text-text-muted text-sm leading-relaxed px-4 pb-4 sm:px-6 sm:pb-5">
                         {faq.answer}
                       </p>
                     </motion.div>

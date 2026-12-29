@@ -6,7 +6,7 @@ import { solutions } from "@/data/portfolio";
 
 export default function Solutions() {
   return (
-    <section id="solutions" className="relative py-16 md:py-24">
+    <section id="solutions" className="relative py-12 sm:py-16 md:py-24">
       <div className="section-container">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -33,9 +33,9 @@ export default function Solutions() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.5, delay: 0.08 * idx }}
-              className={`relative flex flex-col p-8 rounded-3xl border transition-all duration-300 h-full ${
+              className={`relative flex flex-col p-6 sm:p-8 rounded-3xl border transition-all duration-300 h-full ${
                 tier.highlighted
-                  ? "bg-card border-gold/50 shadow-gold-glow lg:-translate-y-3"
+                  ? "bg-card border-gold/50 shadow-gold-glow mt-3 lg:mt-0 lg:-translate-y-3"
                   : "card-base border-border"
               }`}
             >

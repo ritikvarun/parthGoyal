@@ -6,7 +6,7 @@ import { education } from "@/data/portfolio";
 
 export default function Certification() {
   return (
-    <section id="education" className="relative py-16 md:py-24">
+    <section id="education" className="relative py-12 sm:py-16 md:py-24">
       <div className="section-container">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -21,7 +21,7 @@ export default function Certification() {
           </h2>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid md:grid-cols-2 gap-4 sm:gap-6">
           {education.map((item, idx) => (
             <motion.div
               key={item.degree}
@@ -29,10 +29,10 @@ export default function Certification() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.5, delay: 0.06 * idx }}
-              className="card-base p-7 md:p-8 flex gap-5 items-start"
+              className="card-base p-5 sm:p-7 md:p-8 flex gap-4 sm:gap-5 items-start"
             >
-              <div className="w-14 h-14 rounded-2xl bg-gold/10 flex items-center justify-center shrink-0">
-                <GraduationCap size={26} className="text-gold" />
+              <div className="w-11 h-11 sm:w-14 sm:h-14 rounded-xl sm:rounded-2xl bg-gold/10 flex items-center justify-center shrink-0">
+                <GraduationCap size={22} className="text-gold sm:w-[26px] sm:h-[26px]" />
               </div>
 
               <div>

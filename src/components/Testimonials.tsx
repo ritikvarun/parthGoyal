@@ -6,7 +6,7 @@ import { coreStrengths } from "@/data/portfolio";
 
 export default function Testimonials() {
   return (
-    <section id="strengths" className="relative py-16 md:py-24">
+    <section id="strengths" className="relative py-12 sm:py-16 md:py-24">
       <div className="section-container">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -21,7 +21,7 @@ export default function Testimonials() {
           </h2>
         </motion.div>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-3 gap-4 sm:gap-6">
           {coreStrengths.map((item, idx) => (
             <motion.figure
               key={item.title}
@@ -29,7 +29,7 @@ export default function Testimonials() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.5, delay: 0.08 * idx }}
-              className="card-base p-7 flex flex-col h-full"
+              className="card-base p-5 sm:p-7 flex flex-col h-full"
             >
               <div className="flex items-center justify-between mb-4">
                 <Sparkles size={22} className="text-gold/60" aria-hidden="true" />

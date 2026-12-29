@@ -12,7 +12,7 @@ interface WorkPreviewProps {
 
 function WorkPreview({ name, subtitle, initials }: WorkPreviewProps) {
   return (
-    <div className="relative h-48 md:h-52 overflow-hidden">
+    <div className="relative h-44 sm:h-48 md:h-52 overflow-hidden">
       <div className="absolute top-0 inset-x-0 flex items-center gap-2 bg-[#0F0F0F] px-4 py-2.5 z-10">
         <span className="w-2.5 h-2.5 rounded-full bg-white/15" />
         <span className="w-2.5 h-2.5 rounded-full bg-white/15" />
@@ -42,7 +42,7 @@ function WorkPreview({ name, subtitle, initials }: WorkPreviewProps) {
 
 export default function Projects() {
   return (
-    <section id="projects" className="relative py-16 md:py-24">
+    <section id="projects" className="relative py-12 sm:py-16 md:py-24">
       <div className="section-container">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -57,7 +57,7 @@ export default function Projects() {
           </h2>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid md:grid-cols-2 gap-6 sm:gap-8">
           {projects.map((project, idx) => (
             <motion.div
               key={project.name}
@@ -76,8 +76,8 @@ export default function Projects() {
                 />
               </div>
 
-              <div className="p-7 flex flex-col flex-1">
-                <h3 className="font-heading text-xl font-semibold mb-3">{project.name}</h3>
+              <div className="p-5 sm:p-7 flex flex-col flex-1">
+                <h3 className="font-heading text-lg sm:text-xl font-semibold mb-3">{project.name}</h3>
 
                 <div className="flex flex-wrap gap-2 mb-5">
                   {project.services.map((service) => (

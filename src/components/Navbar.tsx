@@ -99,7 +99,7 @@ export default function Navbar() {
             e.preventDefault();
             navigateTo("#home");
           }}
-          className="font-heading text-xl md:text-2xl font-semibold tracking-wide transition-opacity duration-200 hover:opacity-80"
+          className="font-heading text-lg sm:text-xl md:text-2xl font-semibold tracking-wide transition-opacity duration-200 hover:opacity-80 whitespace-nowrap"
         >
           Parth <span className="gold-text">Goyal</span>
         </a>
@@ -165,7 +165,7 @@ export default function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3, ease: "easeInOut" }}
-            className="md:hidden glass-nav overflow-hidden"
+            className="md:hidden glass-nav overflow-y-auto max-h-[calc(100vh-4rem)]"
           >
             <ul className="flex flex-col gap-1 px-6 py-5">
               {navLinks.map((item, idx) => (

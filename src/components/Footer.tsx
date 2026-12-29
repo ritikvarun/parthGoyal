@@ -11,9 +11,9 @@ const footerServices = [
 
 export default function Footer() {
   return (
-    <footer className="relative border-t border-border pt-12 pb-8">
+    <footer className="relative border-t border-border pt-12 pb-20 sm:pb-8">
       <div className="section-container">
-        <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-10 pb-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 sm:gap-10 pb-10">
           <div className="lg:col-span-1 sm:col-span-2">
             <p className="font-heading text-xl font-semibold mb-2">
               {siteInfo.firstName} <span className="gold-text">{siteInfo.lastName}</span>
@@ -115,7 +115,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-border pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <div className="border-t border-border pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
           <p className="text-text-muted text-xs">
             © 2026 {siteInfo.name} Portfolio. All rights reserved.
           </p>

@@ -40,7 +40,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="relative py-16 md:py-24">
+    <section id="contact" className="relative py-12 sm:py-16 md:py-24">
       <div className="section-container">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -55,7 +55,7 @@ export default function Contact() {
           </h2>
         </motion.div>
 
-        <div className="grid lg:grid-cols-[0.85fr_1.15fr] gap-12">
+        <div className="grid lg:grid-cols-[0.85fr_1.15fr] gap-8 lg:gap-12">
           <motion.div
             initial={{ opacity: 0, x: -24 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -63,29 +63,29 @@ export default function Contact() {
             transition={{ duration: 0.5 }}
             className="space-y-5"
           >
-            <a href={`mailto:${siteInfo.email}`} className="flex items-center gap-4 card-base p-5">
+            <a href={`mailto:${siteInfo.email}`} className="flex items-center gap-4 card-base p-4 sm:p-5">
               <span className="w-11 h-11 rounded-xl bg-gold/10 flex items-center justify-center shrink-0">
                 <Mail size={18} className="text-gold" />
               </span>
-              <div>
+              <div className="min-w-0">
                 <p className="text-xs text-text-muted">Email</p>
-                <p className="text-sm text-text">{siteInfo.email}</p>
+                <p className="text-sm text-text break-all">{siteInfo.email}</p>
               </div>
             </a>
 
-            <a href={siteInfo.phoneHref} className="flex items-center gap-4 card-base p-5">
+            <a href={siteInfo.phoneHref} className="flex items-center gap-4 card-base p-4 sm:p-5">
               <span className="w-11 h-11 rounded-xl bg-gold/10 flex items-center justify-center shrink-0">
                 <Phone size={18} className="text-gold" />
               </span>
-              <div>
+              <div className="min-w-0">
                 <p className="text-xs text-text-muted">Phone</p>
                 <p className="text-sm text-text">{siteInfo.phone}</p>
               </div>
             </a>
 
-            <div className="inline-flex items-center gap-2 card-base px-4 py-2.5 rounded-full w-fit">
+            <div className="inline-flex items-center gap-2 card-base px-4 py-2.5 rounded-full max-w-full">
               <MapPin size={15} className="text-gold shrink-0" />
-              <span className="text-sm text-text">{siteInfo.location}</span>
+              <span className="text-xs sm:text-sm text-text">{siteInfo.location}</span>
             </div>
 
             <a
@@ -137,7 +137,7 @@ export default function Contact() {
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.5 }}
             onSubmit={handleSubmit}
-            className="rounded-2xl border border-border bg-card/60 backdrop-blur-xl shadow-card p-8 space-y-5"
+            className="rounded-2xl border border-border bg-card/60 backdrop-blur-xl shadow-card p-5 sm:p-8 space-y-5"
           >
             <div className="grid sm:grid-cols-2 gap-5">
               <div>
@@ -150,7 +150,7 @@ export default function Contact() {
                   required
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  className="w-full bg-background/60 border border-border rounded-xl px-4 py-3 text-sm text-text placeholder:text-text-muted focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none transition-all"
+                  className="w-full bg-background/60 border border-border rounded-xl px-4 py-3 text-base sm:text-sm text-text placeholder:text-text-muted focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none transition-all"
                   placeholder="Your full name"
                 />
               </div>
@@ -164,7 +164,7 @@ export default function Contact() {
                   required
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  className="w-full bg-background/60 border border-border rounded-xl px-4 py-3 text-sm text-text placeholder:text-text-muted focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none transition-all"
+                  className="w-full bg-background/60 border border-border rounded-xl px-4 py-3 text-base sm:text-sm text-text placeholder:text-text-muted focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none transition-all"
                   placeholder="you@company.com"
                 />
               </div>
@@ -180,7 +180,7 @@ export default function Contact() {
                   type="text"
                   value={formData.businessName}
                   onChange={(e) => setFormData({ ...formData, businessName: e.target.value })}
-                  className="w-full bg-background/60 border border-border rounded-xl px-4 py-3 text-sm text-text placeholder:text-text-muted focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none transition-all"
+                  className="w-full bg-background/60 border border-border rounded-xl px-4 py-3 text-base sm:text-sm text-text placeholder:text-text-muted focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none transition-all"
                   placeholder="Your company or brand"
                 />
               </div>
@@ -193,7 +193,7 @@ export default function Contact() {
                   type="text"
                   value={formData.website}
                   onChange={(e) => setFormData({ ...formData, website: e.target.value })}
-                  className="w-full bg-background/60 border border-border rounded-xl px-4 py-3 text-sm text-text placeholder:text-text-muted focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none transition-all"
+                  className="w-full bg-background/60 border border-border rounded-xl px-4 py-3 text-base sm:text-sm text-text placeholder:text-text-muted focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none transition-all"
                   placeholder="yourbusiness.com"
                 />
               </div>
@@ -207,7 +207,7 @@ export default function Contact() {
                 id="budget"
                 value={formData.budget}
                 onChange={(e) => setFormData({ ...formData, budget: e.target.value })}
-                className="w-full bg-background/60 border border-border rounded-xl px-4 py-3 text-sm text-text focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none transition-all appearance-none"
+                className="w-full bg-background/60 border border-border rounded-xl px-4 py-3 text-base sm:text-sm text-text focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none transition-all appearance-none"
               >
                 <option value="" className="bg-card">
                   Select a range
@@ -240,7 +240,7 @@ export default function Contact() {
                 rows={4}
                 value={formData.requirements}
                 onChange={(e) => setFormData({ ...formData, requirements: e.target.value })}
-                className="w-full bg-background/60 border border-border rounded-xl px-4 py-3 text-sm text-text placeholder:text-text-muted focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none transition-all resize-none"
+                className="w-full bg-background/60 border border-border rounded-xl px-4 py-3 text-base sm:text-sm text-text placeholder:text-text-muted focus:border-gold focus:ring-2 focus:ring-gold/25 outline-none transition-all resize-none"
                 placeholder="Tell me about your SEO, Meta Ads, e-commerce, or marketing goals..."
               />
             </div>

@@ -23,7 +23,7 @@ const iconMap: Record<WhyChooseMeItem["icon"], LucideIcon> = {
 
 export default function WhyChooseMe() {
   return (
-    <section id="why-choose-me" className="relative py-16 md:py-24">
+    <section id="why-choose-me" className="relative py-12 sm:py-16 md:py-24">
       <div className="section-container">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -38,7 +38,7 @@ export default function WhyChooseMe() {
           </h2>
         </motion.div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
           {whyChooseMe.map((item, idx) => {
             const Icon = iconMap[item.icon];
             return (
@@ -48,7 +48,7 @@ export default function WhyChooseMe() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-60px" }}
                 transition={{ duration: 0.5, delay: 0.06 * idx }}
-                className="card-base p-7 group"
+                className="card-base p-5 sm:p-7 group"
               >
                 <div className="w-11 h-11 rounded-xl bg-gold/10 flex items-center justify-center mb-5 transition-all duration-300 group-hover:bg-gold/15 group-hover:scale-105">
                   {Icon && <Icon size={20} className="text-gold" />}

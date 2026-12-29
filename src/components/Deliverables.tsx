@@ -6,7 +6,7 @@ import { deliverables } from "@/data/portfolio";
 
 export default function Deliverables() {
   return (
-    <section className="relative py-16 md:py-24">
+    <section className="relative py-12 sm:py-16 md:py-24">
       <div className="section-container">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -21,7 +21,7 @@ export default function Deliverables() {
           </h2>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-4">
+        <div className="grid md:grid-cols-2 gap-3 sm:gap-4">
           {deliverables.map((item, idx) => (
             <motion.div
               key={item}
@@ -29,12 +29,12 @@ export default function Deliverables() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.5, delay: 0.06 * idx }}
-              className="card-base p-6 flex items-center gap-4"
+              className="card-base p-4 sm:p-6 flex items-center gap-3.5 sm:gap-4"
             >
-              <span className="w-10 h-10 rounded-full bg-gold/10 flex items-center justify-center shrink-0">
-                <CheckCircle2 size={20} className="text-gold" />
+              <span className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gold/10 flex items-center justify-center shrink-0">
+                <CheckCircle2 size={18} className="text-gold" />
               </span>
-              <span className="text-text font-medium">{item}</span>
+              <span className="text-text text-sm sm:text-base font-medium">{item}</span>
             </motion.div>
           ))}
         </div>

@@ -20,7 +20,7 @@ const iconMap: Record<ServiceItem["icon"], LucideIcon> = {
 
 export default function Services() {
   return (
-    <section id="services" className="relative py-16 md:py-24">
+    <section id="services" className="relative py-12 sm:py-16 md:py-24">
       <div className="section-container">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -35,7 +35,7 @@ export default function Services() {
           </h2>
         </motion.div>
 
-        <div className="grid sm:grid-cols-2 gap-6">
+        <div className="grid sm:grid-cols-2 gap-4 sm:gap-6">
           {services.map((service, idx) => {
             const Icon = iconMap[service.icon];
             return (
@@ -45,7 +45,7 @@ export default function Services() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-60px" }}
                 transition={{ duration: 0.5, delay: 0.08 * idx }}
-                className="card-base p-8 group"
+                className="card-base p-5 sm:p-8 group"
               >
                 <div className="flex items-start gap-4 mb-5">
                   <div className="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-gold/15 group-hover:scale-105">
