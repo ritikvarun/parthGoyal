@@ -3,6 +3,8 @@
 @tailwind utilities;
 
 :root {
+  --font-playfair: "Playfair Display", Georgia, serif;
+  --font-poppins: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
   --gold: #d4af37;
   --gold-light: #e6c55a;
   --gold-dark: #b8921f;
